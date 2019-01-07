@@ -4,4 +4,4 @@ Actions:
 * [[ConsoleLogAction]]
 
 Activators:
-* [[ButtonActivator]]
+* [[InputButtonActivator]]
