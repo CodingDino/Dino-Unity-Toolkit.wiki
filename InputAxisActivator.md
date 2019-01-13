@@ -4,7 +4,7 @@ This is an [[Activator]] component, and does nothing on its own, instead trigger
 
 *Image: An InputAxisActivator set up to move a character left or right.*
 
-![](https://sarahmakesgames.files.wordpress.com/2019/01/inputaxisactivator-e1547412869407.png)
+![](https://sarahmakesgames.files.wordpress.com/2019/01/inputaxisactivator2-e1547413460477.png)
 
 ## Properties
 
@@ -15,6 +15,7 @@ These are the conditions which must be met in order for the actions to be trigge
 | Parameter:   | Description:  |
 | :----------- | :------------ | 
 | _Axis Name_  | The axis the player must use to activate these actions. Axis must be set up in Unity's [InputManager](https://docs.unity3d.com/Manual/class-InputManager.html) and must match the name EXACTLY.  |
+| _Cooldown_ | How frequently can this activation happen, in seconds? Use 0 for no limit. |
 
 ### Actions
 
