@@ -4,6 +4,8 @@ You can learn more about each of the components for the toolkit here, as well as
 
 [[Actions|Action]]:
 * [[ConsoleAction]]
+* [[SetVelocity2DAction]]
 
 [[Activators|Activator]]:
 * [[InputButtonActivator]]
+* [[InputAxisActivator]]
