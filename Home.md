@@ -1,7 +1,7 @@
 Welcome to the FifeCollege-Unity-DragNDrop wiki!
 
-Actions:
-* [[ConsoleLogAction]]
+[[Actions]]:
+* [[ConsoleAction]]
 
-Activators:
+[[Activators]]:
 * [[InputButtonActivator]]
