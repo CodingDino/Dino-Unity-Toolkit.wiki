@@ -2,9 +2,10 @@ The **ConsoleAction** component prints text to the Unity editor's console.
 
 This is an [[Action]] component, and therefore must be triggered by a separate [[Activator]] component. Actions and Activators make up the core system for the **Fife College Drag 'n Drop Toolkit**.
 
-![ConsoleAction printing three different logs to the console.](https://sarahmakesgames.files.wordpress.com/2019/01/screenshot-2019-01-13-at-16.04.41-e1547395895628.png)
+*Image: ConsoleAction printing three different logs to the console.*
 
-*ConsoleAction printing three different logs to the console.*
+![](https://sarahmakesgames.files.wordpress.com/2019/01/screenshot-2019-01-13-at-16.04.41-e1547395895628.png)
+
 
 ## Actions
 
