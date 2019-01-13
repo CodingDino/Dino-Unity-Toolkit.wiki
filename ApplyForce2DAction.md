@@ -4,11 +4,11 @@ This is an [[Action]] component, and therefore must be triggered by a separate [
 
 *Image: ApplyForce2DAction attached to a player. There are no parameters.*
 
-![](https://sarahmakesgames.files.wordpress.com/2019/01/setvelocity2daction-e1547414130473.png)
+![](https://sarahmakesgames.files.wordpress.com/2019/01/applyforce2daction-e1547417400806.png)
 
 *Image: ApplyForce2DAction attached to a square which applies a positive y force when a button is pressed using an [[InputButtonActivator]].*
 
-![](https://sarahmakesgames.files.wordpress.com/2019/01/inputaxisactivatorvid.gif)
+![](https://sarahmakesgames.files.wordpress.com/2019/01/applyforce2dactionvid.gif)
 
 ## Actions
 
