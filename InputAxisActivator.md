@@ -26,3 +26,4 @@ These are the lists of actions that will be activated when the above conditions 
 | _On Axis Changed ()_ | Activates when the axis changes from its previous value. |
 | _On Axis Start ()_ | Activates when the axis becomes non-zero. |
 | _On Axis End ()_ | Activates when the axis becomes zero. |
+| _On Axis Active ()_ | Activates every frame while the axis is non-zero. |
