@@ -4,6 +4,8 @@ This is an [[Action]] component, and therefore must be triggered by a separate [
 
 ![ConsoleAction printing three different logs to the console.](https://sarahmakesgames.files.wordpress.com/2019/01/screenshot-2019-01-13-at-16.04.41-e1547395895628.png)
 
+*ConsoleAction printing three different logs to the console.*
+
 ## Actions
 
 This component has several Action functions that can be triggered by Activators.
