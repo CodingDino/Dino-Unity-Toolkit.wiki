@@ -4,19 +4,26 @@ This is an [[Activator]] component, and does nothing on its own, instead trigger
 
 *Image: An InputActionActivator set up to print some text to the console.*
 
-![](https://sarahmakesgames.files.wordpress.com/2019/01/inputbuttonactivator-e1547401476370.png)
+![](https://sarahmakesgames.files.wordpress.com/2019/01/inputbuttonactivator2-e1547412090464.png)
 
 
 ## Properties
 
+### Conditions
+
+These are the conditions which must be met in order for the actions to be triggered.
+
 | Parameter:   | Description:  |
 | :----------- | :------------ | 
 | _Button_     | The button the player must press to activate these actions. Button must be set up in Unity's [InputManager](https://docs.unity3d.com/Manual/class-InputManager.html) and must match the name EXACTLY.  |
-| _Press Type_ | What part of the button press acts as the trigger? Options are PRESS, HOLD, or RELEASE. |
 | _Cooldown_ | How frequently can this activation happen, in seconds? Use 0 for no limit. |
-| _Actions_ | These are the actions which will be triggered when the above conditions are met. |
 
-Press type determines what part of the button press to activate on. Possible types include:
-- PRESS - Only activates when button is first pressed down.
-- HOLD - Activates every frame the button is held down.
-- RELEASE - Only activates when  a button is released.
+### Actions
+
+These are the lists of actions that will be activated when the above conditions are met
+
+| Parameter:   | Description:  |
+| :----------- | :------------ | 
+| _On Button Pressed ()_ | Activates when button is first pressed down. |
+| _On Button Held ()_ | Activates every frame the button is held down. |
+| _On Button Released ()_ | Activates when the button is released. |
