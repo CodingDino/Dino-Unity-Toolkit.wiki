@@ -15,25 +15,25 @@ This component has several Action functions that can be triggered by Activators.
 
 This will print the supplied text to the Unity console, as a log. Use this to display info that doesn't indicate a problem with the game.
 
-| Parameter:       | Description:  |
-| :--------------- | :------------ | 
-| _messageToPrint_ | The text that will be printed to the console. |
+| Parameter:         | Description:  |
+| :----------------- | :------------ | 
+| _Message To Print_ | The text that will be printed to the console. |
 
 ### ActionPrintWarning
 
 This will print the supplied text to the Unity console, as a warning. Use for minor issues that wouldn't stop the game from running but might indicate a problem.
 
-| Parameter:       | Description:  |
-| :--------------- | :------------ | 
-| _messageToPrint_ | The text that will be printed to the console. |
+| Parameter:         | Description:  |
+| :----------------- | :------------ | 
+| _Message To Print_ | The text that will be printed to the console. |
 
 ### ActionPrintError
 
 This will print the supplied text to the Unity console, as an error. Use this for major issues that could cause the game to break. You can set the console to pause the game when one of these issues occurs, so you can deal with the problem.
 
-| Parameter:       | Description:  |
-| :--------------- | :------------ | 
-| _messageToPrint_ | The text that will be printed to the console. |
+| Parameter:         | Description:  |
+| :----------------- | :------------ | 
+| _Message To Print_ | The text that will be printed to the console. |
 
 
 
