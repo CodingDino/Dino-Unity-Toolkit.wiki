@@ -1,4 +1,4 @@
-The **SetVelocity2DAction** component changed the velocity of a [Rigidbody2D](https://docs.unity3d.com/Manual/class-Rigidbody2D.html) component attached to the same GameObject. When you attach this component, the **Rigidbody2D** will automatically be attached as well. You will not be able to remove the **Rigidbody2D** component while the **SetVelocity2DAction** is attached. 
+The **SetVelocity2DAction** component changes the velocity of a [Rigidbody2D](https://docs.unity3d.com/Manual/class-Rigidbody2D.html) component attached to the same GameObject. When you attach this component, the **Rigidbody2D** will automatically be attached as well. You will not be able to remove the **Rigidbody2D** component while the **SetVelocity2DAction** is attached. 
 
 This is an [[Action]] component, and therefore must be triggered by a separate [[Activator]] component. Actions and Activators make up the core system for the **Fife College Drag 'n Drop Toolkit**.
 
