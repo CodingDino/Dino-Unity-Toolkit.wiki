@@ -1,4 +1,4 @@
-An **Activator** is a type of component from the **Fife College Drag n Drop Toolkit**. Activators don't actually do anything themselves - rather, they tell [[Action]] components when those components should perform their functionality.
+An **Activator** is a type of component from the **Dino Unity Toolkit**. Activators don't actually do anything themselves - rather, they tell [[Action]] components when those components should perform their functionality.
 
 For example, you might want to make your character jump when a button is pressed. To do that, you would attach an [[InputButtonActivator]] component, which tells an Action to happen when a button is pressed. However, by itself this won't actually do anything - you need to tell it what Action to perform! To do that, you need to attach an Action such as the [[ApplyForce2DAction]] to your character, and hook this component up to your InputButtonActivator. Now, when a button is pressed, the InputButtonActivator will tell the ApplyForceAction to perform its function.
 
