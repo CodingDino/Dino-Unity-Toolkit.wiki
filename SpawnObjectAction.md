@@ -1,6 +1,6 @@
 The **SpawnObjectAction** component creates a copy of a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html).
 
-This is an [[Action]] component, and therefore must be triggered by a separate [[Activator]] component. Actions and Activators make up the core system for the **Fife College Drag 'n Drop Toolkit**.
+This is an [[Action]] component, and therefore must be triggered by a separate [[Activator]] component. Actions and Activators make up the core system for the **Dino Unity Toolkit**.
 
 *Image: SpawnObjectAction attached to a GameObject.*
 
@@ -14,7 +14,7 @@ This is an [[Action]] component, and therefore must be triggered by a separate [
 
 This component has several Action functions that can be triggered by Activators.
 
-### ActionSpawnObject
+### ActionSpawnObject()
 
 This action creates a duplicate (clone) of the provided GameObject. It places the new clone at the position and rotation of the SpawnObjectAction's GameObject.
 
