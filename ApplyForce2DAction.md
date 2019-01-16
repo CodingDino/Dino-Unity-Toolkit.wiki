@@ -1,6 +1,6 @@
 The **ApplyForce2DAction** component adds a force to a [Rigidbody2D](https://docs.unity3d.com/Manual/class-Rigidbody2D.html) component attached to the same GameObject. The result is a "push" in the direction of the force - this might be used for jumping, throwing an item, hitting / breaking something, etc. When you attach this component, the **Rigidbody2D** will automatically be attached as well. You will not be able to remove the **Rigidbody2D** component while the **ApplyForce2DAction** is attached. 
 
-This is an [[Action]] component, and therefore must be triggered by a separate [[Activator]] component. Actions and Activators make up the core system for the **Dino Unity Toolkit**.
+This is an [[Action]] component, and therefore must be triggered by a separate [[Activator]] component. Actions, Activators, and [[Data]] make up the core system for the **Dino Unity Toolkit**.
 
 *Image: ApplyForce2DAction attached to a player. There are no parameters.*
 
