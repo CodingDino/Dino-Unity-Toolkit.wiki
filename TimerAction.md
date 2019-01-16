@@ -14,6 +14,12 @@ This is an [[Action]] component, and therefore must be triggered by a separate [
 
 Note: The timer will not start by default. Try using an [[InitializationActivator]] if you want it to start right away.
 
+## Properties
+
+| Parameter: | Description:  |
+| :--------- | :------------ | 
+| _Count Mode_    | Should the timer count up or count down? |
+
 ## Actions
 
 This component has several Action functions that can be triggered by Activators.
