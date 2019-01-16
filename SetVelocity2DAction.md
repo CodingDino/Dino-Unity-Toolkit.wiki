@@ -10,7 +10,7 @@ This is an [[Action]] component, and therefore must be triggered by a separate [
 
 ![](https://sarahmakesgames.files.wordpress.com/2019/01/inputaxisactivatorvid.gif)
 
-## Parameters
+## Properties
 
 | Parameter: | Description:  |
 | :--------- | :------------ | 
