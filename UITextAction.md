@@ -12,7 +12,7 @@ This is an [[Action]] component, and therefore must be triggered by a separate [
 
 ## Properties
 
-| Parameter: | Description:  |
+| Property: | Description:  |
 | :--------- | :------------ | 
 | _Limit Float Decimals_    | Should we limit the display of decimals for float values? |
 | _Num Decimals_    | Only used if Limit Float Decimals is set to true. Float values will only display this many decimal places. |
