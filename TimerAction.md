@@ -2,7 +2,7 @@ The **TimerAction** component controls a [[FloatData]] and counts either up or d
 
 The TimerAction component might be used impose a cooldown on player abilities, spawn objects or enemies, provide an overall time limit for a level, or track how long it takes the player to complete a level to serve as a scoring system.
 
-This is an [[Action]] component, and therefore must be triggered by a separate [[Activator]] component. Actions, Activators, and Data make up the core system for the **Fife College Drag 'n Drop Toolkit**.
+This is an [[Action]] component, and therefore must be triggered by a separate [[Activator]] component. Actions, Activators, and [[Data]] make up the core system for the **Dino Unity Toolkit**.
 
 *Image: TimerAction set to count upwards when activated.*
 
@@ -24,11 +24,11 @@ Note: The timer will not start by default. Try using an [[InitializationActivato
 
 This component has several Action functions that can be triggered by Activators.
 
-### ActionStartTimer
+### ActionStartTimer()
 
 This action starts the timer running. Once running, it will update the connected FloatData component every frame, either adding or subtracting the time passed that frame.
 
-### ActionStopTimer
+### ActionStopTimer()
 
 This action stops the timer. Until started again, it will not updated the FloatData component.
 
