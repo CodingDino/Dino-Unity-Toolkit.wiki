@@ -2,7 +2,7 @@ The **ApplyForce2DAction** component adds a force to a [Rigidbody2D](https://doc
 
 This is an [[Action]] component, and therefore must be triggered by a separate [[Activator]] component. Actions, Activators, and [[Data]] make up the core system for the **Dino Unity Toolkit**.
 
-*Image: ApplyForce2DAction attached to a player. There are no parameters.*
+*Image: ApplyForce2DAction attached to a player.*
 
 ![](https://sarahmakesgames.files.wordpress.com/2019/01/applyforce2daction-e1547417400806.png)
 
