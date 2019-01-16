@@ -1,6 +1,6 @@
 The **SetVelocity2DAction** component changes the velocity of a [Rigidbody2D](https://docs.unity3d.com/Manual/class-Rigidbody2D.html) component attached to the same GameObject. When you attach this component, the **Rigidbody2D** will automatically be attached as well. You will not be able to remove the **Rigidbody2D** component while the **SetVelocity2DAction** is attached. 
 
-This is an [[Action]] component, and therefore must be triggered by a separate [[Activator]] component. Actions and Activators make up the core system for the **Fife College Drag 'n Drop Toolkit**.
+This is an [[Action]] component, and therefore must be triggered by a separate [[Activator]] component. Actions, Activators, and [[Data]] make up the core system for the **Dino Unity Toolkit**.
 
 *Image: SetVelocity2DAction set up with a speed multiplier of 5.*
 
@@ -20,7 +20,7 @@ This is an [[Action]] component, and therefore must be triggered by a separate [
 
 This component has several Action functions that can be triggered by Activators.
 
-### ActionSetVelocity
+### ActionSetVelocity()
 
 This will set both the x and y portions of the velocity, using a vector. The Speed parameter on the SetVelocity2DAction will be multiplied by the x and y portions of the velocity.
 
@@ -28,7 +28,7 @@ This will set both the x and y portions of the velocity, using a vector. The Spe
 | :------------- | :------------ | 
 | _New Velocity_ | Both the x and y components of the new velocity. |
 
-### ActionSetXVelocity
+### ActionSetXVelocity()
 
 This will set only the x velocity on the Rigidbody2D - the y velocity will remain unaltered. Use this for horizontal movement, that will still allow the player to fall or jump. The Speed parameter on the SetVelocity2DAction will be multiplied by the supplied x velocity.
 
@@ -36,7 +36,7 @@ This will set only the x velocity on the Rigidbody2D - the y velocity will remai
 | :--------------- | :------------ | 
 | _New X Velocity_ | The new x portion of the velocity. |
 
-### ActionSetYVelocity
+### ActionSetYVelocity()
 
 This will set only the y velocity on the Rigidbody2D - the x velocity will remain unaltered. Use this for steady vertical movement. The Speed parameter on the SetVelocity2DAction will be multiplied by the supplied y velocity.
 
