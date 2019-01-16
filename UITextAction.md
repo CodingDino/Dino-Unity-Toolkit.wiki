@@ -1,6 +1,6 @@
 The **UITextAction** component changes the displayed text for one of Unity's built in UI [Text](https://docs.unity3d.com/Manual/script-Text.html) components. The UITextAction component must be attached to a GameObject that has a Text component on it, and therefore must be in the UI (a child of a [Canvas](https://docs.unity3d.com/Manual/class-Canvas.html) object).
 
-This is an [[Action]] component, and therefore must be triggered by a separate [[Activator]] component. Actions, Activators, and [[Data]] make up the core system for the **Fife College Drag 'n Drop Toolkit**.
+This is an [[Action]] component, and therefore must be triggered by a separate [[Activator]] component. Actions, Activators, and [[Data]] make up the core system for the **Dino Unity Toolkit**.
 
 *Image: UITextAction set up to limit the number of decimal places displayed.*
 
@@ -21,7 +21,7 @@ This is an [[Action]] component, and therefore must be triggered by a separate [
 
 This component has several Action functions that can be triggered by Activators.
 
-### ActionSetTextString
+### ActionSetTextString()
 
 This action sets the attached Text component's displayed text to the string value supplied.
 
@@ -29,7 +29,7 @@ This action sets the attached Text component's displayed text to the string valu
 | :----------------- | :------------ | 
 | _New Text_ | The new string value for the displayed text. |
 
-### ActionSetTextInt
+### ActionSetTextInt()
 
 This action takes the int value supplied and converts it to a string, then displays it using the attached Text component.
 
@@ -37,7 +37,7 @@ This action takes the int value supplied and converts it to a string, then displ
 | :----------------- | :------------ | 
 | _New Text_ | The int value that will be converted to a string and displayed |
 
-### ActionSetTextFloat
+### ActionSetTextFloat()
 
 This action takes the float value supplied and converts it to a string, then displays it using the attached Text component. If Limit Float Decimals has been set to true, the float value will be simplified when being converted to a string, limiting the number of decimal places based on the setting for Num Decimals.
 
