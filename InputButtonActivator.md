@@ -1,6 +1,6 @@
 The **InputButtonActivator** component triggers an action whenever a specified button is pressed. Input buttons can be keyboard buttons, mouse buttons, or gamepad buttons, and are used to control things like jumping or attacking - anything that has a simply on/off value. They can be set up in Unity's [InputManager](https://docs.unity3d.com/Manual/class-InputManager.html).
 
-This is an [[Activator]] component, and does nothing on its own, instead triggering a linked [[Action]] component. Actions and Activators make up the core system for the **Fife College Drag 'n Drop Toolkit**.
+This is an [[Activator]] component, and does nothing on its own, instead triggering a linked [[Action]] component. Actions, Activators, and [[Data]] make up the core system for the **Dino Unity Toolkit**.
 
 *Image: An InputButtonActivator set up to print some text to the console.*
 
