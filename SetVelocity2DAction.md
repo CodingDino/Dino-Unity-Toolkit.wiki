@@ -12,7 +12,7 @@ This is an [[Action]] component, and therefore must be triggered by a separate [
 
 ## Properties
 
-| Parameter: | Description:  |
+| Property: | Description:  |
 | :--------- | :------------ | 
 | _Speed_    | Multiplier used to alter velocity sent from Activators. Use 1 to leave velocities unaltered. |
 
