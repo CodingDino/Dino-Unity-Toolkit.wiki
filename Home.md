@@ -10,6 +10,7 @@ You can learn more about each of the components for the toolkit here, as well as
 * [[ApplyForce2DAction]]
 * [[TimerAction]]
 * [[SpawnObjectAction]]
+* [[UITextAction]]
 
 [[Activators|Activator]]:
 * [[InputButtonActivator]]
