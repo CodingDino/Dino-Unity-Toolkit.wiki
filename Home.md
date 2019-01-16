@@ -9,11 +9,16 @@ You can learn more about each of the components for the toolkit here, as well as
 * [[SetVelocity2DAction]]
 * [[ApplyForce2DAction]]
 * [[TimerAction]]
+* [[SpawnObjectAction]]
 
 [[Activators|Activator]]:
 * [[InputButtonActivator]]
 * [[InputAxisActivator]]
-* [[LifeCycleActivator]]
+* [[InitializationActivator]]
+* [[UpdateActivator]]
+* [[DecomissionActivator]]
+* [[OnCollision2DActivator]]
+* [[OnTrigger2DActivator]]
 
 [[Data]]:
 * [[BoolData]]
