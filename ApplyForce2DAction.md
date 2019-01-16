@@ -14,7 +14,7 @@ This is an [[Action]] component, and therefore must be triggered by a separate [
 
 This component has several Action functions that can be triggered by Activators.
 
-### ActionApplyForce
+### ActionApplyForce()
 
 This will apply a force to the RigidBody in both the x and y directions, using a vector.
 
@@ -22,7 +22,7 @@ This will apply a force to the RigidBody in both the x and y directions, using a
 | :--------------- | :------------ | 
 | _Force To Apply_ | Both the x and y components of the force to be applied. |
 
-### ActionApplyXForce
+### ActionApplyXForce()
 
 This will apply a force to the RigidBody in only the x direction.
 
@@ -30,7 +30,7 @@ This will apply a force to the RigidBody in only the x direction.
 | :----------------- | :------------ | 
 | _X Force To Apply_ | The amount of force to be applied, in the x direction. |
 
-### ActionApplyYForce
+### ActionApplyYForce()
 
 This will apply a force to the RigidBody in only the y direction.
 
