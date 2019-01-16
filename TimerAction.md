@@ -16,7 +16,7 @@ Note: The timer will not start by default. Try using an [[InitializationActivato
 
 ## Properties
 
-| Parameter: | Description:  |
+| Property: | Description:  |
 | :--------- | :------------ | 
 | _Count Mode_    | Should the timer count up or count down? |
 
