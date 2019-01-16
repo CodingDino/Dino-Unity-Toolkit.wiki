@@ -1,6 +1,6 @@
 The **InitializationActivator** component triggers an action when Unity's initialization functions are called. See Unity's [Execution Order](https://docs.unity3d.com/Manual/ExecutionOrder.html) documentation for details about when each of these functions are called and in what order relative to other functions.
 
-This is an [[Activator]] component, and does nothing on its own, instead triggering a linked [[Action]] component. Actions, Activators, and [[Data]] make up the core system for the **Fife College Drag 'n Drop Toolkit**.
+This is an [[Activator]] component, and does nothing on its own, instead triggering a linked [[Action]] component. Actions, Activators, and [[Data]] make up the core system for the **Dino Unity Toolkit**.
 
 *Image: An InitializationActivator set up to start a timer when the game starts.*
 
