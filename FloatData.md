@@ -2,7 +2,7 @@ The **FloatData** component stores a single floating point value, aka [float](ht
 
 A FloatData is most commonly used with the [[TimerAction]] component to store time values. You might also use it to store distance, speed, or other values which need decimal places.
 
-This is a [[Data]] component, and includes both [[Action]] functions and [[Activator]] triggers. Actions, Activators, and Data make up the core system for the **Fife College Drag 'n Drop Toolkit**.
+This is a [[Data]] component, and includes both [[Action]] functions and [[Activator]] triggers. Actions, Activators, and Data make up the core system for the ** Dino Unity Toolkit**.
 
 *Image: A FloatData component set up to work with a TimerAction as a countdown from 20 seconds. When it reaches 0, it will spawn a copy of the player (using a [[SpawnObjectAction]] and reset its own value back to 20, restarting the countdown. It is also set up to send its value to a [[UITextAction]] each time it changes.*
 
