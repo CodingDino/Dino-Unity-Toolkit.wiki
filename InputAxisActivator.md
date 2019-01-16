@@ -12,7 +12,7 @@ This is an [[Activator]] component, and does nothing on its own, instead trigger
 
 These are the conditions which must be met in order for the actions to be triggered.
 
-| Parameter:   | Description:  |
+| Property:   | Description:  |
 | :----------- | :------------ | 
 | _Axis Name_  | The axis the player must use to activate these actions. Axis must be set up in Unity's [InputManager](https://docs.unity3d.com/Manual/class-InputManager.html) and must match the name EXACTLY.  |
 | _Cooldown_ | How frequently can this activation happen, in seconds? Use 0 for no limit. |
@@ -21,7 +21,7 @@ These are the conditions which must be met in order for the actions to be trigge
 
 These are the lists of actions that will be activated when the above conditions are met
 
-| Parameter:   | Description:  |
+| Property:   | Description:  |
 | :----------- | :------------ | 
 | _On Axis Changed ()_ | Activates when the axis changes from its previous value. |
 | _On Axis Start ()_ | Activates when the axis becomes non-zero. |
