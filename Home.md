@@ -2,6 +2,9 @@ This wiki houses the documentation for the **Dino Unity Toolkit**.
 
 You can learn more about each of the components for the toolkit here, as well as tutorials and example projects.
 
+## Tutorials
+* [[How To Install]]
+
 ## Components
 
 [[Actions|Action]]:
