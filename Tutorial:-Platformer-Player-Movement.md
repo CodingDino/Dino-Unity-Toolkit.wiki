@@ -91,5 +91,62 @@ Now if you press play, your player should fall and be caught by the platform!
 
 ![Caught](https://sarahmakesgames.files.wordpress.com/2019/02/platformermovementcatch.gif)
 
-#Jumping
+# Jumping
 
+Finally, we can get to jumping. Just as with horizontal movement, jumping is done by using an Activator to trigger an Action. In this case, we don't have positive and negative buttons - just a single button, so we will be using an [[InputButtonActivator]] component to trigger our jump. Add that to the player now.
+
+Just like with our InputAxisActivator, we need to tell our InputButtonActivator what button to use. For the Button field, add "Jump" as the button. By default, Unity has this button set up to be the space bar.
+
+![InputButtonActivator](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-16-at-14.51.24.png)
+
+Jumping works using forces, so the Action component we should use is the [[ApplyForce2DAction]]. Add this to your player.  
+
+![ApplyForce2DAction](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-16-at-14.53.32.png)
+
+Now we just need to hook them up. Find the On Button Pressed Action list field on the player's InputButtonActivator component. Drag in the player to the slot (the action we want to trigger is on the player). 
+
+![Jump Activator](https://sarahmakesgames.files.wordpress.com/2019/02/jump-activator.png)
+
+Now select the ApplyForce2DAction and the ActionApplyYForce function. This time it doesn't need to be Dynamic, because our Activator doesn't need to send any extra information to the Action. 
+
+![Jump Action Function](https://sarahmakesgames.files.wordpress.com/2019/02/jump-function.png)
+
+However, we get another field now after selecting our Action function - a number. This is how much force we should apply. This will control how high our player can jump. Let's set it to 300 for now - we can always change it later.
+
+![Jump Force](https://sarahmakesgames.files.wordpress.com/2019/02/jump-force.png)
+
+Now if you press play, you can jump!
+
+![Jump Works](https://sarahmakesgames.files.wordpress.com/2019/02/platformermovementjump.gif)
+
+# Restrict Jumping
+
+The only problem now is that you can jump infinitely! This isn't too hard to fix. Logically, what we want is to turn off the ability to jump when your feet aren't touching the ground, and turn it on again when they are touching the ground. Sounds like we need an Activator to sense touching the ground, and an Action to disable or enable a component!
+
+First, let's add a new collision box to represent the player's feet. Create a new GameObject as a child of the player by right-clicking the player in the hierarchy and choosing "Create Empty". Name the new GameObject "Player-Feet". 
+
+On the new GameObject, add a BoxCollider2D component. Use the Edit Collider button to position the collider around the player's feet - it should extend a bit below their feet so it can sense the ground they are standing on. You should also change the collider to be a trigger by checking the "IsTrigger" box.
+
+![Feet](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-16-at-15.13.08.png)
+
+Now, add a new Activator component to the feet - the [[OnTrigger2DActivator]]. This Activator will trigger an action based on whether anything is within the trigger area defined by the attached Collider. Now all we need to do is make it turn on our jump ability when we touch the ground, and turn it off when we leave the ground!
+
+Find the On Trigger Enter Action list field on the OnTrigger2DActivator. Create a new entry in the list and drag our main player GameObject in. Find the InputButtonActivator, which we use to trigger our jumps. Now, instead of finding an action function, we'll just use the built in Unity "enabled" function. Select this, and check the check box - this means that when something enters the feet Collider zone, we will enable the InputButtonActivator on the player.
+
+![Feet Trigger Enter](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-16-at-15.22.06.png)
+
+Finally, go down to the On Trigger Exit Action list field. Create a new entry and drag in the player. Find the same enabled function for the InputButtonActivator, but this time, uncheck the box. This will disable the InputButtonActivator when something leaves the feet Collider zone.
+
+![Feet Trigger Exit](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-16-at-15.22.12.png)
+
+Now if you press play, your player should only be able to jump if touching the ground!
+
+# Further Development
+
+Your player works, but they aren't very polished. You might want to add a few things to make them seem more complete, such as:
+
+* Walking, jumping, and falling animations using an Animator component and an [[AnimatorAction]]. You can set animation parameters based on the left/right buttons, and whether the player is touching the ground,
+* Jump sound effects using a AudioSource component and an [[AudioAction]]. You can trigger the AudioAction to play the audio when the player presses the jump button.
+* Flip the sprite left/right when changing directions using a [[FlipSpriteAction]].
+
+You can see the [[Example Platformer]] project to see how this might be done.
