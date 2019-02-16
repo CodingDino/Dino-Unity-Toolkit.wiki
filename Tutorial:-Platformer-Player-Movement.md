@@ -71,7 +71,7 @@ If you press play right now, the player will fall right through this platform. T
 
 On your new platform, add a new component - a BoxCollider2D. You can edit the collider so that it fits your platform by using the Edit Collider button.
 
-![Platform Collider](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-16-at-14.26.28-1.png)
+![Platform Collider](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-16-at-14.35.42.png)
 
 Add a Collider to your player as well. For players, the CapsuleCollider2D is a good default choice, but you can choose different Colliders based on the shape of your player. Again, make sure to edit your Collider so it matches the visual shape of your player.
 
@@ -89,4 +89,4 @@ This is easily fixed by adding a constraint on rotation to our RigidBody2D. This
 
 Now if you press play, your player should fall and be caught by the platform!
 
-![Caught](https://sarahmakesgames.files.wordpress.com/2019/02/freezerotation.png)
+![Caught](https://sarahmakesgames.files.wordpress.com/2019/02/platformermovementcatch.gif)
