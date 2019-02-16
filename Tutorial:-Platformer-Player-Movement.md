@@ -49,9 +49,22 @@ Finally, from the dropdown list, find the SetVelocity2DAction and open its sub-l
 
 ![Dynamic Action](https://sarahmakesgames.files.wordpress.com/2019/02/dynamicaction.png)
 
-Time to test it! If you press play now, you should be able to move your character left and right by using a/d or the arrow keys.
+Time to test it! If you press play now, you should be able to move your player avatar left and right by using a/d or the arrow keys.
 
 ![Platformer Movement Horizontal](https://sarahmakesgames.files.wordpress.com/2019/02/platformermovementhorizontal.gif)
 
+### Falling
+
+Before we get jumping working, let's add falling back in. All you have to do is change the RigidBody2D component's Gravity Scale field back to 1. 
+
+![Gravity 1](https://sarahmakesgames.files.wordpress.com/2019/02/gravityone.png)
+
+When you press play, your player avatar will fall out of the camera view.
+
+![Falling](https://sarahmakesgames.files.wordpress.com/2019/02/platformermovementfall.gif)
+
+That's not great - we can't see our character anymore! Let's add a simple platform in to catch them. You can use any sprite you want - in the tutorial files we have a simple pixel to use and stretch to cover most of the bottom of the screen. Just make sure the platform is big enough to walk around on.
+
+![Platform](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-16-at-14.26.28.png)
 
 
