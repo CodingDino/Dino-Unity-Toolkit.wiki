@@ -31,7 +31,7 @@ Right now there is nothing for this Activator to trigger. What we want is when t
 
 Let's add a [[SetVelocity2DAction]] component to our player avatar, in the same way we added the InputAxisActivator component above. This will automatically also add a RigidBody2D component to handle the player's physics, since our SetVelocity2DAction component requires it to work.
 
-![SetVelocity2DAction](blob:https://wordpress.com/57c6e2b6-b562-4853-8d60-9323fee641ea)
+![SetVelocity2DAction](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-16-at-13.45.38.png)
 
 If you pressed play right now, your player would start falling! We don't want that just yet (we'll tackle that later in the tutorial), so on the RigidBody2D component, change the Gravity Scale field to 0.
 
