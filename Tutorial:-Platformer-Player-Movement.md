@@ -1,6 +1,6 @@
 This tutorial will walk you through adding platformer style movement to your player avatar. All you need to start is a sprite for your player avatar. If you don't want to create your own sprite, you can use the one in the tutorials folder of the toolkit.
 
-### Setup
+# Setup
 
 First, drag your sprite into the scene. You should now have a GameObject in your scene with just a SpriteRenderer attached.
 
@@ -15,7 +15,7 @@ Now that we have our player, we need to think logically about what we want the p
 
 So, let's tackle these one at a time.
 
-### Left and Right Movement
+# Left and Right Movement
 
 Our first order of business is to get our player moving left and right. Movement sounds like an [[Action]]. Remember that in the Dino Toolkit, Actions can't happen by themselves and have to be triggered by an [[Activator]]. In this case, the Activator is pressing a button - or to be more precise, pressing one of two buttons. With movement there is a positive and negative button, this is called an "Axis" in Unity. So the Activator we need is not the [[InputButtonActivator]] - it is instead the [[InputAxisActivator]].
 
@@ -53,7 +53,7 @@ Time to test it! If you press play now, you should be able to move your player a
 
 ![Platformer Movement Horizontal](https://sarahmakesgames.files.wordpress.com/2019/02/platformermovementhorizontal.gif)
 
-### Falling
+# Falling
 
 Before we get jumping working, let's add falling back in. All you have to do is change the RigidBody2D component's Gravity Scale field back to 1. 
 
@@ -90,3 +90,6 @@ This is easily fixed by adding a constraint on rotation to our RigidBody2D. This
 Now if you press play, your player should fall and be caught by the platform!
 
 ![Caught](https://sarahmakesgames.files.wordpress.com/2019/02/platformermovementcatch.gif)
+
+#Jumping
+
