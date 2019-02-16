@@ -9,7 +9,7 @@ Basics:
 * [[Tutorial - Hello World]]
 
 Player Movement:
-* [[Tutorial - Platformer Player Movement]]
+* [[Tutorial: Platformer Player Movement]]
 * [[Tutorial - RPG Player Movement]]
 * [[Tutorial - Twin Stick Player Movement]]
 * [[Tutorial - Racing Player Movement]]
