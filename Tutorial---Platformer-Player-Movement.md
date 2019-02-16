@@ -19,6 +19,37 @@ So, let's tackle these one at a time.
 
 Our first order of business is to get our player moving left and right. Movement sounds like an [[Action]]. Remember that in the Dino Toolkit, Actions can't happen by themselves and have to be triggered by an [[Activator]]. In this case, the Activator is pressing a button - or to be more precise, pressing one of two buttons. With movement there is a positive and negative button, this is called an "Axis" in Unity. So the Activator we need is not the [[InputButtonActivator]] - it is instead the [[InputAxisActivator]].
 
-Click on your player, click on the "Add Component" button in the Inspector panel, and type in "InputAxisActivator" and add it. Your player should now have the new component.
+Click on your player, click on the "Add Component" button in the Inspector panel, and type in "InputAxisActivator" and add it. Your player should now have the new component. 
 
 ![InputAxisActivator](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-16-at-13.41.26.png)
+
+At the moment, it doesn't know what keys to pay attention to. Find the Axis Name field and set it to "Horizontal" - this is an axis set up by default in Unity to handle a/d and arrow key presses.
+
+![Axis Name](https://sarahmakesgames.files.wordpress.com/2019/02/axisname.png)
+
+Right now there is nothing for this Activator to trigger. What we want is when the player presses a button on the axis, the player avatar will perform an Action - move left or right. For platformer movement, we will use velocity to control movement. 
+
+Let's add a [[SetVelocity2DAction]] component to our player avatar, in the same way we added the InputAxisActivator component above. This will automatically also add a RigidBody2D component to handle the player's physics, since our SetVelocity2DAction component requires it to work.
+
+![SetVelocity2DAction](blob:https://wordpress.com/57c6e2b6-b562-4853-8d60-9323fee641ea)
+
+If you pressed play right now, your player would start falling! We don't want that just yet (we'll tackle that later in the tutorial), so on the RigidBody2D component, change the Gravity Scale field to 0.
+
+![Gravity Zero](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-16-at-13.48.04.png)
+
+Let's also find the Speed field on our SetVelocity2DAction and set it to 10 - this will be a bit more obvious movement.
+
+![Speed](https://sarahmakesgames.files.wordpress.com/2019/02/speed.png)
+
+We now have an Action and an Activator, but they aren't hooked up! In your InputAxisActivator component, find the "OnAxisActive" Action list field. Add our SetVelocity2DAction to the list by clicking the plus button the bottom right of the action list, then dragging the Player GameObject in to the new slot. 
+
+![InSlot](https://sarahmakesgames.files.wordpress.com/2019/02/actionlist.png)
+
+Finally, from the dropdown list, find the SetVelocity2DAction and open its sub-list. The action we want is "ActionSetXVelocity", because X is left to right. However, this action is in the list twice! It's really important in this case that we choose the one at the top, in the "Dynamic" section. Dynamic actions have information passed to them from the Activator. In this case, it will pas along which direction key we are pressing, left or right.
+
+![Dynamic Action](https://sarahmakesgames.files.wordpress.com/2019/02/dynamicaction.png)
+
+Time to test it! If you press play now, you should be able to move your character left and right by using a/d or the arrow keys.
+
+
+
