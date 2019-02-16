@@ -51,5 +51,7 @@ Finally, from the dropdown list, find the SetVelocity2DAction and open its sub-l
 
 Time to test it! If you press play now, you should be able to move your character left and right by using a/d or the arrow keys.
 
+![Platformer Movement Horizontal](https://sarahmakesgames.files.wordpress.com/2019/02/platformermovementhorizontal.gif)
+
 
 
