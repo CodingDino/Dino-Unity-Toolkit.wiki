@@ -67,4 +67,26 @@ That's not great - we can't see our character anymore! Let's add a simple platfo
 
 ![Platform](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-16-at-14.26.28.png)
 
+If you press play right now, the player will fall right through this platform. That's because neither of them have Collider components. Without Colliders, Unity doesn't know what shapes these objects are and can't use collision detection to make them bounce off eachother.
 
+On your new platform, add a new component - a BoxCollider2D. You can edit the collider so that it fits your platform by using the Edit Collider button.
+
+![Platform Collider](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-16-at-14.26.28-1.png)
+
+Add a Collider to your player as well. For players, the CapsuleCollider2D is a good default choice, but you can choose different Colliders based on the shape of your player. Again, make sure to edit your Collider so it matches the visual shape of your player.
+
+![Player Collider](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-16-at-14.35.20.png)
+
+**Important Note:** You must use 2D style colliders, or your physics won't work properly for 2D games!
+
+Now if you press play, your player should be caught by the platform! However, you might notice your player easily falls over if you try to move...
+
+![Tip Over](https://sarahmakesgames.files.wordpress.com/2019/02/platformermovementtipover.gif)
+
+This is easily fixed by adding a constraint on rotation to our RigidBody2D. This means the physics engine is not allowed to change the rotation of our player. Go to the RigidBody2D component on the player, expand the "Constraints" section, and check the "Z" box for "Freeze Rotation".
+
+![Freeze Rotation](https://sarahmakesgames.files.wordpress.com/2019/02/freezerotation.png)
+
+Now if you press play, your player should fall and be caught by the platform!
+
+![Caught](https://sarahmakesgames.files.wordpress.com/2019/02/freezerotation.png)
