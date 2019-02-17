@@ -4,4 +4,4 @@ Once it's downloaded, open the Unity project where you want to use the toolkit. 
 
 After a short wait, you should now have the Dino Unity Toolkit imported! You should see a new folder in your Project panel, "Dino Toolkit" - all examples and scripts should be contained in that folder.
 
-To get started, try out the [Hello World Tutorial|Tutorial: Hello World] and learn the ropes!
+To get started, try out the [[Hello World Tutorial|Tutorial: Hello World]] and learn the ropes!
