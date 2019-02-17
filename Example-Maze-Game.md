@@ -1,0 +1,1 @@
+The example maze game is included in the Dino Unity Toolkit package. This game demonstrates how the toolkit can be used to make a simple maze style game. The game is very simple at the moment, and will be improved in future updates.
