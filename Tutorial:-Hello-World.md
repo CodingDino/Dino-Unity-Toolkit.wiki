@@ -1,0 +1,3 @@
+Welcome to the Dino Toolkit! This tutorial is a "Hello World", a programming tradition when using a new tool or language. In this tutorial, you will learn to use an Activator to trigger an Action, which is the basis for how everything in the Dino Toolkit works. The Activator will be a key press, and the Action will be to print the words "Hello World" to the developer console.
+
+Before you start, make sure you have downloaded and imported your toolkit. You can use the [[Tutorial: How To Install|How To Install Tutorial]] to do this.
