@@ -50,3 +50,25 @@ When you have selected ActionPrintWarning as the Action our Activator should tak
 
 ![Printed Text](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-17-at-14.47.34.png)
 
+# Testing
+
+That's everything set up - now to see if it works! First, we need to actually have our console panel out so we can see if anything gets printed to it. Make sure it is open by selecting Window > General > Console.
+
+To test our game, we need to press Play at the top of the Unity window. The game is now running, but nothing will happen - that's because we haven't told anything to happen until we press the "Jump" (space) key! Press the space key while the game panel has focus. You should see a new line appear in your console, saying "Hello World". Success!
+
+![Testing](https://sarahmakesgames.files.wordpress.com/2019/02/screenshot-2019-02-17-at-14.54.33.png)
+
+If the message did not appear, or you get error messages, make sure you have typed "Jump" correctly in your button name field on the InputButtonActivator - remember that in game development, spelling and capitalisation usually has to match exactly for things to work! If it's still not working, go over the previous steps carefully to determine where things went wrong.
+
+# Challenge
+
+You got the basics working - great job! Now to try some new things to test and build on your understanding so far. Try the following challenges on your own:
+
+* Make it print a different message, such as "Howdy partner!" or anything you like.
+* Change the print action - try the Warning and Error versions, and see the difference. These use Unity's built in logging functionality, so you can sort and filter them based on the log type. Useful!
+* Make it print something different when the button is released. You can even try printing while the button is held down - use the Cooldown field to make this less spammy.
+* Change the button that must be pressed to print out the message. You can see what buttons Unity has built in by going to Edit > Project Settings > Input. You can even customise and change these - just remember, spelling and capitalisation matters! You might want to look at [Unity's key input information](https://docs.unity3d.com/Manual/ConventionalGameInput.html)for details on how to map to different keys.
+* Change the Action that is carried out. You can try some of the other Action scripts instead of just printing to the console. Maybe you want to play a sound, spawn a block, move into the air - there are many Actions available!
+* Change the Activator that triggers the action. You can have the action triggered every frame, when the game starts, when two objects bump into eachother, when a timer runs down - there are lots of Activators available!
+
+Once you are done experimenting, why not try out making a player move around and jump using the [[Platform Movement Tutorial|Tutorial: Platformer Player Movement]]? Good luck and have fun!
