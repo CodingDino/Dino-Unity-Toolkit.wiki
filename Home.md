@@ -13,6 +13,7 @@ Player Movement:
 * [[Tutorial: RPG Player Movement]]
 * [[Tutorial: Twin Stick Player Movement]]
 * [[Tutorial: Racing Player Movement]]
+* [[Tutorial: Player Animation]]
 
 Objectives:
 * [[Tutorial: Doors]]
