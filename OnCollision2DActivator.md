@@ -1,8 +1,8 @@
-The **OnCollision2DActivator** component triggers an action whenever an object collides with the object the component is attached to. Extra conditions can be set to only react when certain objects collide, or to react when the collision ends or while it is occurring.
+The **OnCollision2DActivator** component triggers an action whenever a different GameObject collides with the GameObject the component is attached to. Both GameObjects must have a Collider2D of some type attached to them. Extra conditions can be set to only react when certain objects collide, or to react when the collision ends or while it is occurring.
 
 This is an [[Activator]] component, and does nothing on its own, instead triggering a linked [[Action]] component. Actions, Activators, and [[Data]] make up the core system for the **Dino Unity Toolkit**.
 
-*Image: An OnCollision2DActivator set up to react when a GameObject called "Player" touches it, and disable that object..*
+*Image: An OnCollision2DActivator set up to react when a GameObject called "Player" touches it, and disable that object.*
 
 ![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Images/OnCollision2DActivator.png)
 
