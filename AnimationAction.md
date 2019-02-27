@@ -4,15 +4,15 @@ This is an [[Action]] component, and therefore must be triggered by a separate [
 
 *Image: AnimationAction attached to a player.*
 
-![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Activators/AnimationAction.png)
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Actions/AnimationAction.png)
 
 *Image: AnimationAction is being used to change the values of the parameter on this animator, using an [[InputAxisActivator]] for movement and [[OnTrigger2DActivator]] for jumping.*
 
-![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Activators/AnimationAction-Example1.gif)
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Actions/AnimationAction-Example1.gif)
 
 *Image: The above animator in action in the scene.*
 
-![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Activators/AnimationAction-Example2.gif)
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Actions/AnimationAction-Example2.gif)
 
 ## Properties
 
