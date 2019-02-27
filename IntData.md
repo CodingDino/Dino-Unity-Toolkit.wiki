@@ -4,7 +4,7 @@ An IntData is commonly used to store score, lives, health, or other values which
 
 This is a [[Data]] component, and includes both [[Action]] functions and [[Activator]] triggers. Actions, Activators, and Data make up the core system for the **Dino Unity Toolkit**.
 
-*Image: An IntData component set up to work with a [[UITextAction]] to display the player's score. When the player collects a coin, it adds to the IntData's value, which then changes the text.*
+*Image: An IntData component set up to work with a [[UITextAction]] to display the player's score. When the player collects a coin, it adds 10 to the IntData's value, which then changes the text.*
 
 ![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Data/IntData.png)
 
