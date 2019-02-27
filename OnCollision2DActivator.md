@@ -4,7 +4,7 @@ This is an [[Activator]] component, and does nothing on its own, instead trigger
 
 *Image: An OnCollision2DActivator set up to react when a GameObject called "Player" touches it, and disable that object.*
 
-![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Images/OnCollision2DActivator.png)
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Activators/OnCollision2DActivator.png)
 
 
 ## Properties
