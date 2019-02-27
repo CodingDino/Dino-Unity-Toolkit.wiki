@@ -11,7 +11,7 @@ This is an [[Activator]] component, and does nothing on its own, instead trigger
 
 ### Activation Lists
 
-These are the lists of actions that will be activated when the above conditions are met
+These are the lists of actions that will be activated.
 
 | Property:   | Description:  |
 | :----------- | :------------ | 
