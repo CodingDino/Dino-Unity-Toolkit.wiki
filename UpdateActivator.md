@@ -16,5 +16,5 @@ These are the lists of actions that will be activated.
 | Property:   | Description:  |
 | :----------- | :------------ | 
 | _On Fixed Update ()_ | Perform these actions for every physics update, which may be less than once per frame. Use this for any physics or movement related actions. |
-| _On Enable ()_ | Perform these actions once per frame. Use this by default. |
-| _On Start ()_ | Perform these actions once per frame, after all Update actions are performed. Use this only if you need to do something after other Update logic. |
+| _On Update ()_ | Perform these actions once per frame. Use this by default. |
+| _On Late Update ()_ | Perform these actions once per frame, after all Update actions are performed. Use this only if you need to do something after other Update logic. |
