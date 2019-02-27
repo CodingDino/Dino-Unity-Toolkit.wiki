@@ -4,7 +4,7 @@ This is an [[Activator]] component, and does nothing on its own, instead trigger
 
 *Image: An empty DecomissionActivator.*
 
-![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Images/DecomissionActivator.png)
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Activators/DecomissionActivator.png)
 
 
 ## Properties
