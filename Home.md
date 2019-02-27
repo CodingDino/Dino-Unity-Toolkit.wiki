@@ -37,21 +37,29 @@ Example Projects:
 ## Components
 
 [[Actions|Action]]:
-* [[ConsoleAction]]
-* [[SetVelocity2DAction]]
+* [[AnimationAction]]
 * [[ApplyForce2DAction]]
-* [[TimerAction]]
+* [[AudioAction]]
+* [[ConsoleAction]]
+* [[DestroyObjectAction]]
+* [[EnableObjectAction]]
+* [[FlipSpriteAction]]
+* [[ParticleSystemAction]]
+* [[SceneAction]]
+* [[SetVelocity2DAction]]
 * [[SpawnObjectAction]]
+* [[TimerAction]]
 * [[UITextAction]]
 
+
 [[Activators|Activator]]:
-* [[InputButtonActivator]]
-* [[InputAxisActivator]]
-* [[InitializationActivator]]
-* [[UpdateActivator]]
 * [[DecomissionActivator]]
+* [[InitializerActivator]]
+* [[InputAxisActivator]]
+* [[InputButtonActivator]]
 * [[OnCollision2DActivator]]
 * [[OnTrigger2DActivator]]
+* [[UpdateActivator]]
 
 [[Data]]:
 * [[BoolData]]
