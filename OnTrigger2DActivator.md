@@ -4,7 +4,7 @@ This is an [[Activator]] component, and does nothing on its own, instead trigger
 
 *Image: An OnTrigger2DActivator set up to react when a GameObject called "Player" overlaps with it, and disable that object.*
 
-![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Images/OnTrigger2DActivator.png)
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Activators/OnTrigger2DActivator.png)
 
 
 ## Properties
