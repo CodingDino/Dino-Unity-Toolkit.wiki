@@ -2,7 +2,7 @@ The **ParticleSystemAction** component controls playback for an attached [Partic
 
 This is an [[Action]] component, and therefore must be triggered by a separate [[Activator]] component. Actions, Activators, and [[Data]] make up the core system for the **Dino Unity Toolkit**.
 
-*Image: ParticleSystemAction attached to the player. The action is triggered by an [[OnTrigger2D]] component when the player touches the ground after being in the air, making a cloud of dust to show their landing.*
+*Image: ParticleSystemAction attached to the player. The action is triggered by an [[OnTrigger2DActivator]] component when the player touches the ground after being in the air, making a cloud of dust to show their landing.*
 
 ![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Actions/ParticleSystemAction.png)
 
