@@ -4,7 +4,7 @@ This tutorial requires a moving player using something like the [[Tutorial: Plat
 
 Before we start, let's clearly state our goal behaviour:
 
-> Reset the player's progress to the beginning of the level whenever the player touch the spikes.
+> Reset the player's progress to the beginning of the level whenever the player touches the spikes.
 
 # Action
 
@@ -24,7 +24,7 @@ The action is now all ready to use - but as always, it must be triggered by an [
 
 In the stated goal behaviour above, the second part of the sentence describes the Activator condition:
 
-> ...whenever the player touch the spikes
+> ...whenever the player touches the spikes.
 
 So, we want an activator that will do something when the player touches a specific object. For this, we'll use the [[OnCollision2DActivator]].
 
