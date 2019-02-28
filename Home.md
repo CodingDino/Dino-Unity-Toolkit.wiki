@@ -25,6 +25,7 @@ Obstacles:
 * [[Tutorial: Instant Death]]
 * [[Tutorial: Enemy Movement]]
 * [[Tutorial: Enemy Spawning]]
+* [[Tutorial: Killing Enemies]]
 * [[Tutorial: Health and Damage]]
 * [[Tutorial: Lives and GameOver]]
 
