@@ -1,6 +1,6 @@
 In this tutorial, you will learn how to create hazards (or enemies) that kill the player instantly on touch. In this case, we'll use some spikes as an example. We'll accomplish the player "death" by reloading the current scene when the player touches the spikes.
 
-This tutorial requires a moving player using something like the [[Tutorial: Platform Movement]] or [[Tutorial: RPG Movement]]. It also requires a spikes sprite with a 2D collider attached to it. Example assets are provided in the tutorial package.
+This tutorial requires a moving player using something like the [[Tutorial: Platformer Player Movement]]. It also requires a spikes sprite with a 2D collider attached to it. Example assets are provided in the tutorial package.
 
 Before we start, let's clearly state our goal behaviour:
 
