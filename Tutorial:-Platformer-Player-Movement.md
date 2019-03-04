@@ -145,7 +145,7 @@ Now if you press play, your player should only be able to jump if touching the g
 
 Your player works, but they aren't very polished. You might want to add a few things to make them seem more complete, such as:
 
-* Walking, jumping, and falling animations using an Animator component and an [[AnimatorAction]]. You can set animation parameters based on the left/right buttons, and whether the player is touching the ground,
+* Walking, jumping, and falling animations using an Animator component and an [[AnimationAction]]. You can set animation parameters based on the left/right buttons, and whether the player is touching the ground,
 * Jump sound effects using a AudioSource component and an [[AudioAction]]. You can trigger the AudioAction to play the audio when the player presses the jump button.
 * Flip the sprite left/right when changing directions using a [[FlipSpriteAction]].
 
