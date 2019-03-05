@@ -20,7 +20,7 @@ Our IntData will be added to a GameObject that will display our score. We can cr
 
 This will create a new GameObject called Canvas, which will hold all of your UI (user interface) type objects. It will also create a Text GameObject as a child of the Canvas. The Text GameObject is the one we'll be using for our score - so go ahead and rename it to "Score" now. 
 
-![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Score01.png)
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Score02.png)
 
 Our Score GameObject will already have a Text component attached. This controls what text is written to the screen. Let's change it to just display the number "0". 
 
