@@ -13,11 +13,13 @@ Player Movement:
 * [[Tutorial: RPG Player Movement]]
 * [[Tutorial: Twin Stick Player Movement]]
 * [[Tutorial: Racing Player Movement]]
-* [[Tutorial: Player Animation]]
+* [[Tutorial: Player Animation]] (unfinished)
 
 Objectives:
-* [[Tutorial: Doors]]
+* [[Tutorial: Collectables]]
 * [[Tutorial: Score]]
+* [[Tutorial: Doors]]
+* [[Tutorial: Win Screen]]
 * [[Tutorial: Keys]]
 * [[Tutorial: Powerups]]
 
@@ -26,8 +28,10 @@ Obstacles:
 * [[Tutorial: Enemy Movement]]
 * [[Tutorial: Enemy Spawning]]
 * [[Tutorial: Killing Enemies]]
-* [[Tutorial: Health and Damage]]
-* [[Tutorial: Lives and GameOver]]
+* [[Tutorial: Health]]
+* [[Tutorial: Damage]]
+* [[Tutorial: Game Over Screen]]
+* [[Tutorial: Lives]]
 
 Example Projects:
 * [[Example Platformer]]
