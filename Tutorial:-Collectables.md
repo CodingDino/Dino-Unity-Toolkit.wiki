@@ -1,5 +1,7 @@
 In this tutorial, you will learn how to create collectables that get "picked up" when the player touches them. In this case, we'll use coins as an example. We'll accomplish picking up the coins by destroying them when the player touches them.
 
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Collectables10.gif)
+
 This tutorial requires a moving player using something like the [[Tutorial: Platformer Player Movement]]. It also requires a coin sprite with a 2D collider attached to it. Example assets are provided in the tutorial package.
 
 Before we start, let's clearly state our goal behaviour:
@@ -74,3 +76,5 @@ _**IMPORTANT:**_ Choose the "Dynamic" version of this action - at the top of the
 If you did the above steps correctly, you should now be able to run your scene, move your player onto the coin, and the coin should disappear. Try it out!
 
 ![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Collectables10.gif)
+
+Next up, try adding a scoring system to your coins in the [[Tutorial: Score]]!
