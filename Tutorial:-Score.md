@@ -82,4 +82,4 @@ Now your visible text should update to match your numerical score any time your 
 
 ![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Score09.gif)
 
-
+You might want to use another Text GameObject to add a label for your score, or use an Image to show an icon next to it. If you want a score based on a timer, check out the [[Tutorial: Timer Score]].
