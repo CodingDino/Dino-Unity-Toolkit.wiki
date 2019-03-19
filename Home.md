@@ -19,6 +19,7 @@ Player Movement:
 Objectives:
 * [[Tutorial: Collectables]]
 * [[Tutorial: Score]]
+* [[Tutorial: Timer Score]]
 * [[Tutorial: Doors]]
 * [[Tutorial: Win Screen]]
 * [[Tutorial: Keys]]
@@ -33,6 +34,7 @@ Obstacles:
 * [[Tutorial: Damage]]
 * [[Tutorial: Game Over Screen]]
 * [[Tutorial: Lives]]
+* [[Tutorial: Time Limit]]
 
 Example Projects:
 * [[Example Platformer]]
