@@ -27,6 +27,7 @@ Objectives:
 
 Obstacles:
 * [[Tutorial: Instant Death]]
+* [[Tutorial: Time Limit]]
 * [[Tutorial: Lives]]
 * [[Tutorial: Game Over Screen]]
 * [[Tutorial: Enemy Movement]]
@@ -34,7 +35,6 @@ Obstacles:
 * [[Tutorial: Killing Enemies]]
 * [[Tutorial: Health]]
 * [[Tutorial: Damage]]
-* [[Tutorial: Time Limit]]
 
 Example Projects:
 * [[Example Platformer]]
