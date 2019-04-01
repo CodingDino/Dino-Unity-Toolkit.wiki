@@ -27,13 +27,13 @@ Objectives:
 
 Obstacles:
 * [[Tutorial: Instant Death]]
+* [[Tutorial: Lives]]
+* [[Tutorial: Game Over Screen]]
 * [[Tutorial: Enemy Movement]]
 * [[Tutorial: Enemy Spawning]]
 * [[Tutorial: Killing Enemies]]
 * [[Tutorial: Health]]
 * [[Tutorial: Damage]]
-* [[Tutorial: Game Over Screen]]
-* [[Tutorial: Lives]]
 * [[Tutorial: Time Limit]]
 
 Example Projects:
