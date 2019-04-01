@@ -44,4 +44,4 @@ The Action and Activator are all set up, but SceneActions won't work if the scen
 
 Try it out - your game should now load the next scene when you player touches the door.
 
-If you want to only unlock the door when certain items have been picked up the player, you can use an [[EnableObjectAction]] to only turn on the door when an item has been picked up. See more in [[Tutorial: Keys]].
+If you want to only unlock the door when certain items have been picked up the player, you can use an [[EnableObjectAction]] to only turn on the door when an item has been picked up. See more info in [[Tutorial: Keys]].
