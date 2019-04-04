@@ -18,6 +18,10 @@ Player Movement:
 * [[Tutorial: Platformer Player Movement]]
 * [[Tutorial: Vehicle Player Movement]]
 
+Environment:
+* [[Tutorial: Blocking Movement]]
+* [[Tutorial: Tilemaps]]
+
 Objectives:
 * [[Tutorial: Collectables]]
 * [[Tutorial: Score]]
