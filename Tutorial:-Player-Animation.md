@@ -1,4 +1,4 @@
-This tutorial will walk you through adding animation for the movement of your player avatar. You should already have added physical movement to the character - see [[Tutorial: RPG Player Movement]] or [[Tutorial: Platformer Player Movement]] for examples.
+This tutorial will walk you through adding animation for the movement of your player avatar. You should already have added physical movement to the character - see [[Tutorial: Four Direction Player Movement]] or [[Tutorial: Platformer Player Movement]] for examples.
 
 To start, you need an animation for your player walking. If you don't want to create your own sprite, you can use the one in the tutorials folder of the toolkit.
 
