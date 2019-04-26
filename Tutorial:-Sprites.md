@@ -18,3 +18,7 @@ There are two ways to add images to your project.
 
 _**Import your assets into your project using one of the above methods.**_
 
+If this has worked, you should now see your image files in your Project window in Unity:
+
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Sprites01.png)
+
