@@ -1,6 +1,6 @@
 This tutorial will walk you through how to import images into your project and how to use them as sprites in your game. No previous actions or tutorials are required - this can be done in a completely empty, new project, with no prior knowledge.
 
-# Import Assets
+# Download Assets
 
 To start, you will need some images to use. For this tutorial, we have provided several images from the asset website Kenney Assets (www.kenney.nl). You can download them as an [Individual Tutorial Download]()
 
@@ -8,7 +8,9 @@ _**Download the assets now, and unzip the folder.**_
 * [Windows unzipping help](https://support.microsoft.com/en-gb/help/14200/windows-compress-uncompress-zip-files)
 * [Mac unzipping help](https://www.dummies.com/computers/macs/how-to-zip-and-unzip-files-on-your-mac/)
 
-The first step to getting images in your game is to import them into the project. In Unity, anything that you want to use in your game must be in the Assets folder inside your project's main folder. If your image is not in this folder, Unity can't find it.
+# Import Assets
+
+We now have our assets downloaded, but Unity doesn't know about them. To get Unity to use our assets, we need to import them into the project. In Unity, anything that you want to use in your game must be in the Assets folder inside your project's main folder. If your image is not in this folder, Unity can't find it.
 
 There are two ways to add images to your project. 
 1. You can copy the files into the Assets folder through your operating system's file browser, just like any other file. The next time you open Unity it will import these files into the project. 
