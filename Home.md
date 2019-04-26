@@ -9,6 +9,10 @@ Basics:
 * [[Tutorial: Hello World]]
 * [[Tutorial: Title Screen]]
 
+Unity Features:
+* [[Tutorial: Sprites]]
+* [[Tutorial: Animation]]
+
 Player Movement:
 * [[Tutorial: Four Direction Player Movement]]
 * [[Tutorial: Player Animation]] (unfinished)
