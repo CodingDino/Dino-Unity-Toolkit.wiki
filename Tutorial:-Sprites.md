@@ -26,3 +26,11 @@ If this has all worked correctly, you should now see your image files in your Pr
 
 ![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Sprites01.PNG)
 
+# Import Settings
+
+Click on one of your image files and look at the inspector window. You will see all the import settings for the image file.
+
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Sprites02.PNG)
+
+These are the default sprite import settings. There is a lot to take in here - you can find detailed information about these settings on [Unity's Texture Component manual page](https://docs.unity3d.com/Manual/class-TextureImporter.html).
+
