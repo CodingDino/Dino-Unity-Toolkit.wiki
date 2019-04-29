@@ -18,9 +18,11 @@ There are two ways to add images to your project.
 
 _**Import your downloaded assets into your project using one of the above methods.**_
 
-If this has worked, you should now see your image files in your Project window in Unity:
+_**NOTE:**_ Copy both the "PNG" and the "Tilesheet" folders in - these are two ways of representing sprites. You don't normally need both, but we'll use both in this tutorial to see how they work. You will not need the "Vectors" folder for this project.
+
+You should also put these into a "Sprites" or "Graphics" sub folder in your Assets folder. This helps keep your project tidy. You can create this by right-clicking Assets and choosing Create > Folder, then dragging the image folders into it.
+
+If this has all worked correctly, you should now see your image files in your Project window in Unity:
 
 ![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Sprites01.PNG)
-
-_**NOTE:**_ Copy both the "PNG" and the "Tilesheet" folders in - these are two ways of representing sprites. You don't normally need both, but we'll use both in this tutorial to see how they work. You will not need the "Vectors" folder for this project.
 
