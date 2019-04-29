@@ -9,6 +9,9 @@ Basics:
 * [[Tutorial: Hello World]]
 * [[Tutorial: Title Screen]]
 
+Quick Reference:
+* [[Cheat Sheet - Pixel Art Image Settings]]
+
 Unity Features:
 * [[Tutorial: Sprites]]
 * [[Tutorial: Animation]]
