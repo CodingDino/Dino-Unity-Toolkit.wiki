@@ -20,7 +20,7 @@ _**Import your downloaded assets into your project using one of the above method
 
 If this has worked, you should now see your image files in your Project window in Unity:
 
-![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Sprites01.png)
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Sprites01.PNG)
 
 NOTE: Copy both the "PNG" and the "Tilesheet" folders in - these are two ways of representing sprites. You don't normally need both, but we'll use both in this tutorial to see how they work. You will not need the "Vectors" folder for this project.
 
