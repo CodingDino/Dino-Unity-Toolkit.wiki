@@ -2,7 +2,7 @@ This tutorial will walk you through how to import images into your project and h
 
 # Download Assets
 
-To start, you will need some images to use. For this tutorial, we have provided several images from the asset website Kenney Assets (www.kenney.nl). You can download them as an [Individual Tutorial Download]()
+To start, you will need some images to use. For this tutorial, we have provided several images from the asset website Kenney Assets (www.kenney.nl). We will be using the [Simplified Platformer Pack](https://www.kenney.nl/assets/simplified-platformer-pack) for this tutorial.
 
 _**Download the assets now, and unzip the folder.**_
 * [Windows unzipping help](https://support.microsoft.com/en-gb/help/14200/windows-compress-uncompress-zip-files)
