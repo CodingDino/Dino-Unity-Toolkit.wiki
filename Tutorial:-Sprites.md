@@ -34,3 +34,18 @@ Click on one of your image files and look at the inspector window. You will see 
 
 These are the default sprite import settings. There is a lot to take in here - you can find detailed information about these settings on [Unity's Texture Component manual page](https://docs.unity3d.com/Manual/class-TextureImporter.html).
 
+If you are working with pixel art, you'll need to make some specific adjustments to avoid blurriness and colour distortion. See the [[Cheat Sheet - Pixel Art Image Settings]] for more information.
+
+# Sprite Editor
+
+The images in the PNG folder are all separated - one sprite per image file. If you look at the entry for one of these files in the project view, you will see the file actually contains another object inside it - you can see this by clicking the triangle next to the file name:
+
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Sprites03.PNG)
+
+This inner object is the actual sprite. For all of these files, we have one sprite per file. However, sometimes you will encounter a different format for sprites, where many sprites are all combined in one file. This is done to improve performance. The sprites in the Tilesheets folder use this style.
+
+Click on one of the Tilesheet files. Right now, Unity thinks, just like for the PNG folder files, that there is only one sprite in this image file. We need to show it that there are multiple sprites in the file. To do that, change the sprite mode to "Multiple", click the "Apply" button, then click the "Sprite Editor" button.
+
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Sprites04.PNG)
+
+This will open the Sprite Editor window. In this window, you can control which part of an image is used for a sprite, where the sprite's pivot is, and even set up 9 slicing. 
