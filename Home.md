@@ -24,6 +24,7 @@ Player Movement:
 * [[Tutorial: Rotate Player Toward Mouse]]
 * [[Tutorial: Platformer Player Movement]]
 * [[Tutorial: Vehicle Player Movement]]
+* [[Tutorial: On Screen Controls Movement]]
 
 Environment:
 * [[Tutorial: Blocking Movement]]
