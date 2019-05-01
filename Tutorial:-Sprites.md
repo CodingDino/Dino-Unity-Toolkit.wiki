@@ -49,3 +49,22 @@ Click on one of the Tilesheet files. Right now, Unity thinks, just like for the 
 ![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Sprites04.PNG)
 
 This will open the Sprite Editor window. In this window, you can control which part of an image is used for a sprite, where the sprite's pivot is, and even set up 9 slicing. 
+
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Sprites05.PNG)
+
+Next, we'll slice our sprite sheet image into several sprites. This image is evenly spaced so it's very easy to slice. Select "Slice" in the top left corner of the Sprite Editor. Change the Type to "Grid by Cell Count" - this is the easiest way when we have a small number of sprites on the sheet that are evenly spaced. If you had a huge number of sprites, using Cell Size is easier since you don't want to count the number of rows/columns, and if they aren't evenly spaced then "Automatic" should be used - but note that this will make sprite based animations look jittery!
+
+Our image has 4 columns and 2 rows, so put a 4 in the "C" field and a 2 in the "R" field. You can leave everything else the same - these should be used if there are borders either between our cells or around the outside edge of the image, or if you want to change the pivot point for all the cells at once.
+
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Sprites06.PNG)
+
+Once your settings are correct, click "Slice". You will now see faint lines between your sprites - if you click on one of the sprites, you will see information for that sprite pop up in the lower right corner, and can more clearly see the outline for the sprite.
+
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Sprites07.PNG)
+
+Click "Apply" in the top right of the Sprite Editor to save your changes, then look at the image in the project view. You will see the single image now has multiple sprites inside it, similar to a folder. These sprites can be used in the exact same way any single-sprite image could be used, either stand alone or in animations.
+
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Sprites08.PNG)
+
+
+
