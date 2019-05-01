@@ -66,5 +66,28 @@ Click "Apply" in the top right of the Sprite Editor to save your changes, then l
 
 ![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Sprites08.PNG)
 
+# Sprite Renderer
+
+To actually use these sprites in the game, you need to attach a [Sprite Renderer](https://docs.unity3d.com/Manual/class-SpriteRenderer.html) component to a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html) in the scene, then assign a sprite to that Sprite Renderer. You can do this manually, by creating a GameObject in the scene, adding the Sprite Renderer component, and finally then either dragging the sprite to the Sprite Renderer's sprite field, or using the circle button next to the field to select the sprite you want.
+
+But, there is an easier way often used to get your sprites into the game. That is to simple drag them from the project folder into the scene. This will automatically create a GameObject with a Sprite Renderer attached and the correct sprite in the Sprite Renderer. Do this now with one of the character sprites.
+
+
+If you select your new Game Object, you should see the Sprite Renderer component. 
+
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Sprites09.PNG)
+
+There are a lot of fields here that allow you to change the way the sprite is displayed. 
+
+* The **Sprite** field tells the renderer which sprite will be drawn to the screen. Sprite-based animation is achieved by changing which sprite is displayed over time.
+* The **Color** field lets you tint the sprite, changing it's colour. This is multiplicative, meaning it combines the existing colour of the sprite with the colour in this field. If your sprite is yellow and you tint it blue, it will turn a greenish colour.
+* The **Flip** fields let you flip the sprite either horizontally or vertically. This will allow you to change the look of the sprite without changing anything in the GameObject itself.
+* The **Sorting Layer** and **Order in Layer** fields control which sprites are drawn on top of other sprites. This is completely separate from the "Layer" attached to all Game Objects (in the top right of a Game Object's inspector window) - those are for physics, not drawing. Layers at the top of the list (or lower order number) are drawn first, and therefore are underneath other sprites (think layers of paint on a canvas - the first ones painted will go underneath later paint layers).
+
+The **Material**, **Draw Mode**, **Mask Interaction**, and **Sprite Sort Point** fields control how the sprite is drawn to the screen. These are more advanced and can be ignored for now - check Unity's documentation if you want more information about them.
+
+Play around with these settings and observe the results. You now know enough to create visuals for your game!
+
+However, in games, still images aren't enough - we need animation! To learn about animation, check out the [[Tutorial: Animation]].
 
 
