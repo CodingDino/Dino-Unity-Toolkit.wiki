@@ -10,7 +10,7 @@ Basics:
 * [[Tutorial: Title Screen]]
 
 Quick Reference:
-* [[Cheat Sheet - Pixel Art Image Settings]]
+* [[Cheat Sheet: Pixel Art Image Settings]]
 
 Unity Features:
 * [[Tutorial: Sprites]]
