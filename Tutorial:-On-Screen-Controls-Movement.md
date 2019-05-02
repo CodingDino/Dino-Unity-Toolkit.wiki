@@ -18,29 +18,25 @@ Our action is to move the player. We'll accomplish this by setting their horizon
 
 Lets create a GameObject for our Player. The easiest way to do this is to drag our player's sprite into the Scene window. This will create a GameObject for the Player with a SpriteRenderer component attached.
 
-TODO: IMAGE
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen01)
 
 Now add the SetVelocity2DAction component to our Player by selecting the player and clicking the "Add Component" button in the inspector.
 
-TODO: IMAGE
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen02)
 
 Select "Dino Toolkit" > "Actions" > "SetVelocity2DAction" from the pop up menu.
 
-TODO: IMAGE
-
 This will add the SetVelocity2DAction component, and will also automatically add a Rigidbody2D component, since Unity knows that our SetVelocity2DAction component requires it.
 
-TODO: IMAGE
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen03)
 
 You can set the speed for your SetVelocity2DAction - this is a multiplier that will scale whatever speed is set. I like mine to be around 10.
-
-TODO: IMAGE
 
 On the Rigidbody2D, you should temporarily turn off gravity by setting the scale to 0. If your game is a platformer, you should turn this back on by setting it to 1 later, once you have added in platforms for the player to stand on.
 
 You should also add a linear drag to the Rigidbody2D. This is so that when we stop pressing the side button, the character will slow down and stop. I like mine around 5. You can try different numbers - the higher the number, the faster the player will slow down.
 
-TODO: IMAGE
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen04)
 
 The action is now all ready to use - but with the Dino Toolkit, and action cannot happen on its own. It must be triggered by an [[Activator]] in order to actually happen.
 
