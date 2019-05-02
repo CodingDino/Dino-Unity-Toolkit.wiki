@@ -18,7 +18,7 @@ Our action is to move the player. We'll accomplish this by setting their horizon
 
 Lets create a GameObject for our Player. The easiest way to do this is to drag our player's sprite into the Scene window. This will create a GameObject for the Player with a SpriteRenderer component attached.
 
-![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen01)
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen01.png)
 
 Now add the SetVelocity2DAction component to our Player by selecting the player and clicking the "Add Component" button in the inspector.
 
