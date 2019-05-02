@@ -50,21 +50,25 @@ We want to detect when the player touches the button, and use the SetVelocity2DA
 
 Drag the right arrow icon into the scene to create a Right Button GameObject. Select the new GameObject and add the InputMouseActivator to it (it's under Dino Toolkit > Activators > InputMouseActivator).
 
-TODO: IMAGE
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen05.png)
 
 The InputMouseActivator is already set up by default to only consider clicks on the attached object. However, to make this work, the object must be given a collider. Add a new component to your button - a BoxCollider2D. Once you add this component, check the "Is Trigger" box. This will keep your button from colliding with the game world.
 
-TODO: IMAGE
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen06.png)
 
 Now we have a collider, this will allow our button to be clicked. We just need to tell the InputMouseActivator what Action to perform when the click happens. There are several different ways we can trigger an action - let's use "OnButtonHeld" so that the player moves for as long as the button is held down. Click the + button in the corner of the light grey box for "OnButtonHeld" to add a new Action for this situation.
 
-TODO: IMAGE
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen07.png)
 
 Drag in the GameObject with the action that will be performed. In our case, the Action is on our Player, so drag the Player GameObject in to your new OnButtonHeld action. Now select "SetVelocity2DAction" > "ActionSetXVelocity" from the dropdown. Finally, enter "1" into the box to indicate the Player should move in the positive x direction - which means to the right.
 
-TODO: IMAGE
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen08.png)
 
 Hit the play button and try it out - if everything was setup correctly, your player should move to the right when you click the button!
+
+# Challenge
+
+Add another button for moving left. This should be exactly the same as the right button, only instead of positive 1 it should use -1 when setting the x velocity.
 
 # Further Development
 
@@ -74,3 +78,4 @@ Here are some ideas to make your controls even better:
 1. Change the linear drag setting on Player's Rigidbody2D to make them come to a stop more quickly, or more gradually.
 1. Make your On Screen Buttons follow the camera by making them children of the camera game object. Then, even if your camera moves, the buttons will stay with it.
 1. Make your On Screen Buttons float in front of the other sprites by giving them a separate Sorting Layer, or a high Order in Layer.
+1. Add a Jump button. Instead of using "Set Velocity", you may want to use "Add Force" instead. See [[Tutorial: Platformer Player Movement]] for more information on how to implement jumping.
