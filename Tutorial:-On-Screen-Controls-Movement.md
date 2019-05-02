@@ -22,13 +22,13 @@ Lets create a GameObject for our Player. The easiest way to do this is to drag o
 
 Now add the SetVelocity2DAction component to our Player by selecting the player and clicking the "Add Component" button in the inspector.
 
-![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen02)
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen02.png)
 
 Select "Dino Toolkit" > "Actions" > "SetVelocity2DAction" from the pop up menu.
 
 This will add the SetVelocity2DAction component, and will also automatically add a Rigidbody2D component, since Unity knows that our SetVelocity2DAction component requires it.
 
-![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen03)
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen03.png)
 
 You can set the speed for your SetVelocity2DAction - this is a multiplier that will scale whatever speed is set. I like mine to be around 10.
 
@@ -36,7 +36,7 @@ On the Rigidbody2D, you should temporarily turn off gravity by setting the scale
 
 You should also add a linear drag to the Rigidbody2D. This is so that when we stop pressing the side button, the character will slow down and stop. I like mine around 5. You can try different numbers - the higher the number, the faster the player will slow down.
 
-![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen04)
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/OnScreen04.png)
 
 The action is now all ready to use - but with the Dino Toolkit, and action cannot happen on its own. It must be triggered by an [[Activator]] in order to actually happen.
 
