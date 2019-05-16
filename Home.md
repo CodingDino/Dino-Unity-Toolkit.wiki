@@ -12,13 +12,13 @@ Basics:
 Quick Reference:
 * [[Cheat Sheet: Pixel Art Image Settings]]
 
-Unity Features:
+Graphics:
 * [[Tutorial: Sprites]]
 * [[Tutorial: Animation]]
+* [[Tutorial: Player Animation]] (unfinished)
 
 Player Movement:
 * [[Tutorial: Four Direction Player Movement]]
-* [[Tutorial: Player Animation]] (unfinished)
 * [[Tutorial: Player Walking Animation]]
 * [[Tutorial: Player Direction Animation]]
 * [[Tutorial: Rotate Player Toward Mouse]]
