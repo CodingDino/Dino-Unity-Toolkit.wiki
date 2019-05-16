@@ -1,0 +1,3 @@
+This tutorial will walk you through how to create a [Tile Palette](https://docs.unity3d.com/Manual/Tilemap-Palette.html), create and paint a [Tilemap](https://docs.unity3d.com/Manual/class-Tilemap.html), how to add collision to your Tilemap, and how to add multiple layers of Tilemaps. You will need to know how to import and work with image files, so complete the [Tutorial: Sprites] first.
+
+We will be using the same assets from the [Tutorial: Sprites] - the [Simplified Platformer Pack](https://www.kenney.nl/assets/simplified-platformer-pack) from the asset website Kenney Assets (www.kenney.nl). Make sure you have these downloaded and imported before beginning.
