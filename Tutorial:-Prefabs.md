@@ -4,7 +4,7 @@ This tutorial will walk you through how to use Prefabs in your game to duplicate
 
 This tutorial requires a moving player using something like the [[Tutorial: Platformer Player Movement]], and a collectable like the one from [[Tutorial: Collectables]]. 
 
-For assets, we will be using several images from the asset website Kenney Assets (www.kenney.nl). We will be using the [Simplified Platformer Pack](https://www.kenney.nl/assets/simplified-platformer-pack) for this tutorial. However, you are welcome to use your own custom assets as desired.
+For assets, we will be using several images from the asset website Kenney Assets (www.kenney.nl). We will be using assets from the [Platformer Art: Pixel Redux](https://kenney.nl/assets/platformer-art-pixel-redux) for this tutorial. However, you are welcome to use your own custom assets as desired.
 
 # Creating a Prefab
 
