@@ -8,6 +8,7 @@ Basics:
 * [[Tutorial: How To Install]]
 * [[Tutorial: Hello World]]
 * [[Tutorial: Title Screen]]
+* [[Tutorial: Prefabs]]
 
 Quick Reference:
 * [[Cheat Sheet: Pixel Art Image Settings]]
