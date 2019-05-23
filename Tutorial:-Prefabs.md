@@ -12,7 +12,7 @@ To create a prefab, we must first crate a GameObject in our scene to base our Pr
 
 Once you have your coin set up, select it in in the Hierarchy window.
 
-![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Prefabs01)
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Prefabs01.png)
 
 To create our prefab, all we have to do is drag this object into the Project window. This will create a new file in our Assets folder with the .prefab extension. This is just a text file with all the settings for your GameObject recorded inside it. You can actually open it up with a text editor to look at the values, and can even change them in the text editor if you want to!
 
