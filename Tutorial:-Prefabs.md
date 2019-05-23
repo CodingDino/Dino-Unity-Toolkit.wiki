@@ -24,7 +24,7 @@ Once you've created this prefab file, it's best to put it into a folder for Pref
 
 You may have noticed that the name for your GameObject in the Hierarchy window has turned blue. This indicates that it is associated with a Prefab. If you select it, you will also see there is a new "Prefab" section at the top of the inspector with three buttons - "Select", "Revert", and "Apply". We'll learn about the last two later, but for now you can use the "Select" button to easily find the prefab file in your Project window that this object is tied to.
 
-![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Prefabs04)
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Prefabs04.png)
 
 # Cloning a Prefab
 
