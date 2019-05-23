@@ -1,6 +1,6 @@
 This tutorial will walk you through how to use Prefabs in your game to duplicate Game Objects and keep their settings in sync, and to spawn them into the game while the game is running.
 
-TODO: Gif of coins spawning when button is pressed
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Prefabs07.gif)
 
 This tutorial requires a moving player using something like the [[Tutorial: Platformer Player Movement]], and a collectable like the one from [[Tutorial: Collectables]]. 
 
