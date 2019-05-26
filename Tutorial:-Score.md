@@ -18,7 +18,9 @@ Our IntData will be added to a GameObject that will display our score. We can cr
 
 ![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Score01.png)
 
-This will create a new GameObject called Canvas, which will hold all of your UI (user interface) type objects. It will also create a Text GameObject as a child of the Canvas. The Text GameObject is the one we'll be using for our score - so go ahead and rename it to "Score" now. 
+This will create a new GameObject called Canvas, which will hold all of your UI (user interface) type objects. The Canvas is rendered in "screen space" by default, so might look a bit strange - it will be much larger than the rest of your game. If you double click on the canvas, you will see its full size - this will match the size of your screen. Use this to position your UI elements like your score text - don't base them on the game world!
+
+You will also have created a Text GameObject as a child of the Canvas. The Text GameObject is the one we'll be using for our score - so go ahead and rename it to "Score" now. 
 
 ![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/Score02.png)
 
