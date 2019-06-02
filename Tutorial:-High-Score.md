@@ -57,6 +57,7 @@ What we will actually use is a special type of component from the Dino Toolkit c
 In our case, we'll be comparing two IntData components, so we need an IntComparison.
 
 1. **Select your high score GameObject.**
+
 1. **Click "Add Component" and select Dino Toolkit > Comparisons > IntComparison**
 
 TODO: IMAGE
@@ -64,7 +65,9 @@ TODO: IMAGE
 3. **In the new IntComparison component, Make sure "Standard Type" is set to "DATA".** 
 
      This means we'll be comparing to an IntData instead of a raw typed in number.
+
 3. **In the IntComparison component, find the "Standard Data" slot and drag the high score's GameObject into the slot.** 
+
      This means we will be comparing to the high score IntData's value.
 
 TODO: IMAGE
