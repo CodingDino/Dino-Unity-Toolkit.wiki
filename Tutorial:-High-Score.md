@@ -82,7 +82,7 @@ In our case, we'll be comparing two IntData components, so we need an IntCompari
 
 1. Drag in the "High Score" GameObject, select **IntData > ActionSetValue** from the list, and drag in the "Score" GameObject to the new slot.
 
-     _This will perform our first action, replacing the high score's value with the current score's value
+     _This will perform our first action, replacing the high score's value with the current score's value._
 
      TODO: IMAGE
 
@@ -122,7 +122,7 @@ Our "High Score" GameObject already has a [[InitializerActivator]] on it - let's
 
 1. Click the + button to add a new Activation to the **On Start ()** list.
 
-1. Drag in the "High Score" GameObject, select **IntComparison > ActionCompareToTarget (Data) ** from the list, and drag in your normal "Score" GameObject.
+1. Drag in the "High Score" GameObject, select **IntComparison > ActionCompareToTarget (Data)** from the list, and drag in your normal "Score" GameObject.
 
      _This means we will compare our current score to our high score when the game starts, and trigger any activations in the **IntComparison** component based on this comparison._
 
