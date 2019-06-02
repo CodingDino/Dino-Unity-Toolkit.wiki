@@ -114,7 +114,9 @@ The first part of this is now our final Activator:
 
 > When the win screen is displayed...
 
-Our "High Score" GameObject already has a [[InitializerActivator]] on it - let's add our new activation to the **On Start ()** section of this Activator. This is because we want to make sure it comes AFTER the score and high score have both been loaded, which are set to load in the **On Awake ()** section.
+This means we should trigger the Comparison's Action when the screen first loads - this is usually done using the **On Awake ()** or **On Start ()** Activations of an [[InitializerActivator]].
+
+Our "High Score" GameObject already has an **InitializerActivator** on it - let's add our new activation to the **On Start ()** section of this Activator. This is because we want to make sure it comes AFTER the score and high score have both been loaded, which are set to load in the **On Awake ()** section.
 
 1. Select your "High Score" GameObject.
 
