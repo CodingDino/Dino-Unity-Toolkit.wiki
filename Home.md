@@ -92,3 +92,5 @@ Example Projects:
 * [[FloatData]]
 * [[StringData]]
 * [[ObjectData]]
+* Comparisons:
+** [[IntComparison]]
