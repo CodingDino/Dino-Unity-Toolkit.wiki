@@ -34,6 +34,7 @@ Environment:
 Objectives:
 * [[Tutorial: Collectables]]
 * [[Tutorial: Score]]
+* [[Tutorial: Persistent Score]]
 * [[Tutorial: High Score]]
 * [[Tutorial: Timer Score]]
 * [[Tutorial: Doors]]
