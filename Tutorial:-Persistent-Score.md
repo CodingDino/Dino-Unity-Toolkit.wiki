@@ -60,7 +60,7 @@ In the second scene, select the score's GameObject. Click "AddComponent" and cho
 
 TODO: Image
 
-In the "On Awake" Activation List, add a new Activation. Drag in the score GameObject and choose "IntData > ActionLoadData()" from the dropdown.
+In the "On Awake" Activation List, add a new Activation. Drag in the score GameObject and choose "IntData > ActionLoadValue()" from the dropdown.
 
 TODO: Image
 
