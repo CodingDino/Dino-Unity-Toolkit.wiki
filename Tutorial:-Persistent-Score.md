@@ -56,7 +56,17 @@ In the second half of our double goal behaviour, our Activator is:
 
 > ...when the player enters the next scene...
 
-For this, we can use a [[InitializerActivator]]. This Acti
+For this, we can use a [[InitializerActivator]]. This Activator can be used to trigger Actions when the scene starts.
 
-If you've used the [[Tutorial: Doors]] to create a portal between scenes, you already have an activator that starts the SceneAction loading the next scene. We just need to call the **ActionSaveValue()** on our IntData to trigger the new Action.
+In the second scene, select the score's GameObject. Click "AddComponent" and choose "Dino Toolkit > Activator > InitializerActivator" from the list.
+
+TODO: Image
+
+In the "On Awake" Activation List, add a new Activation. Drag in the score GameObject and choose "IntData > ActionLoadData()" from the dropdown.
+
+TODO: Image
+
+This will load whatever data has been saved to the linked Save ID, up into our score's active IntData. This should automatically call any Actions in the "On Value Change ()" Activation List, such as Actions to update the text displaying the score.
+
+You're score is now all set up! If you want to, you can also use the **ActionClearSavedValue()** on the IntData to remove any saved data, for example if you want to reset the player's score. If you want to go one step further and add a high score system, see [[Tutorial: High Score]].
 
