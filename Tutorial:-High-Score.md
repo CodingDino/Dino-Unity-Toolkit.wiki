@@ -32,7 +32,7 @@ What this means right now is that we have no extra components that need to be ad
 
 # Action 2 - Display Message
 
-We'll look at the last action first, since it is the simplest:
+The last part of the goal behaviour describes a second action:
 
 >...display a congratulatory message.
 
