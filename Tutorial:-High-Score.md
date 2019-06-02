@@ -61,7 +61,9 @@ In our case, we'll be comparing two IntData components, so we need an IntCompari
 
 TODO: IMAGE
 
-3. **In the new IntComparison component, Make sure "Standard Type" is set to "DATA".** This means we'll be comparing to an IntData instead of a raw typed in number.
-3. **In the IntComparison component, find the "Standard Data" slot and drag the high score's GameObject into the slot.** This means we will be comparing to the high score IntData's value.
+3. **In the new IntComparison component, Make sure "Standard Type" is set to "DATA".** 
+    This means we'll be comparing to an IntData instead of a raw typed in number.
+3. **In the IntComparison component, find the "Standard Data" slot and drag the high score's GameObject into the slot.** 
+    This means we will be comparing to the high score IntData's value.
 
 TODO: IMAGE
