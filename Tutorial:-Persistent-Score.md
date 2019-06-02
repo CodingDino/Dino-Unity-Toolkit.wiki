@@ -30,7 +30,7 @@ In the first half of our double goal behaviour, our [[Activator]] is:
 
 If you've used the [[Tutorial: Doors]] to create a portal between scenes, you already have an activator that starts the SceneAction loading the next scene. We just need to call the **ActionSaveValue()** on our IntData to trigger the new Action.
 
-Select your door, and move to the [[OnCollission2DActivator]]. In the **On Collision Enter ()** section, add a new Action to the list and link the Score GameObject. Find the IntData in the drop down and choose the ActionSaveValue() function.
+Select your door, and move to the [[OnCollision2DActivator]]. In the **On Collision Enter ()** section, add a new Action to the list and link the Score GameObject. Find the IntData in the drop down and choose the ActionSaveValue() function.
 
 TODO: Image
 
