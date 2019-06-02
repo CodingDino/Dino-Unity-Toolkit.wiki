@@ -66,7 +66,7 @@ In our case, we'll be comparing two IntData components, so we need an IntCompari
 
 1. Make sure **Standard Type** is set to "DATA".
 
-     _This means we'll be comparing to an IntData instead of a raw typed in number._
+     _This means we'll be comparing to an IntData component attached to a GameObject, instead of a raw typed in number._
 
 1. Find the **Standard Data** slot and drag the high score's GameObject into the slot.
 
