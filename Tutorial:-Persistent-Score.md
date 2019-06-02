@@ -1,5 +1,7 @@
 In this tutorial, you will learn how to save the player's score when leaving one scene, and load it again when entering a new scene. This can be used to make the score persist between areas or levels. We'll accomplish this by using the saveID and the Save/Load functions on the score's [[Data]] component.
 
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/PersistentScore05.gif)
+
 This tutorial requires a score system such as the one from [[Tutorial: Score]]. It also requires some kind of player movement (like from the [[Tutorial: Platformer Player Movement]]) and a way to trigger a scene change, such as the doors in [[Tutorial: Doors]].
 
 Before we start, let's clearly state our goal behaviour:
@@ -20,7 +22,7 @@ What we DO need to do is set the **Save ID** property on our IntData component. 
 
 Select your score's GameObject and find the IntData component on it. Find the Save ID property and type "Score" into the box.
 
-TODO: Image
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/PersistentScore01.gif)
 
 # Activator 1 - Exit First Scene
 
@@ -32,7 +34,7 @@ If you've used the [[Tutorial: Doors]] to create a portal between scenes, you al
 
 Select your door, and move to the [[OnCollision2DActivator]]. In the **On Collision Enter ()** section, add a new Action to the list and link the Score GameObject. Find the IntData in the drop down and choose the ActionSaveValue() function.
 
-TODO: Image
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/PersistentScore02.gif)
 
 Your score value should now save when you touch the door! Let's get it loading in the next scene.
 
@@ -58,13 +60,17 @@ For this, we can use a [[InitializerActivator]]. This Activator can be used to t
 
 In the second scene, select the score's GameObject. Click "AddComponent" and choose "Dino Toolkit > Activator > InitializerActivator" from the list.
 
-TODO: Image
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/PersistentScore03.gif)
 
 In the "On Awake" Activation List, add a new Activation. Drag in the score GameObject and choose "IntData > **ActionLoadValue()**" from the dropdown.
 
-TODO: Image
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/PersistentScore04.gif)
 
 This will load whatever data has been saved to the linked Save ID, up into our score's active IntData. This should automatically call any Actions in the "On Value Change ()" Activation List, such as Actions to update the text displaying the score.
+
+Try it out - it should end up something like this:
+
+![](https://github.com/CodingDino/Dino-Unity-Toolkit/blob/master/Documentation/Tutorials/PersistentScore05.gif)
 
 You're score is now all set up! If you want to, you can also use the **ActionClearSavedValue()** on the IntData to remove any saved data, for example if you want to reset the player's score. If you want to go one step further and add a high score system, see [[Tutorial: High Score]].
 
