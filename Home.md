@@ -93,4 +93,4 @@ Example Projects:
 * [[StringData]]
 * [[ObjectData]]
 * Comparisons:
-** [[IntComparison]]
+ * [[IntComparison]]
