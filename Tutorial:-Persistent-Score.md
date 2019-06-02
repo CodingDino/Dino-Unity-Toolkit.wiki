@@ -44,9 +44,7 @@ Now you need to open your second scene, where the player will enter, and where y
 
 As with saving, this is already part of the IntData component on the score reader. So again, we don't need to add any new components - we just need to set up the save ID just as in the first section above! Set it to the same ID as in the previous scene: "Score".
 
-Select your score's GameObject and find the IntData component on it. Find the Save ID property and type "Score" into the box.
-
-TODO: Image
+Select your score's GameObject and find the IntData component on it. Find the Save ID property and type "Score" into the box. This is exactly as in the first step above, see the video there if you need more guidance.
 
 **WARNING:** It is REALLY important to mind your spelling and capitalisation for the Save ID! If it's not the same in both scenes, the score you save won't be the same score you load up later!
 
