@@ -128,7 +128,7 @@ Our "High Score" GameObject already has an **InitializerActivator** on it - let'
 
      _This means we will compare our current score to our high score when the game starts, and trigger any activations in the **IntComparison** component based on this comparison._
 
-     *WARNING:* Make sure to chose the "IntData" Action and not the "int" - otherwise you won't be able to drag your "Score" GameObject in!
+     **WARNING:** Make sure to chose the "IntData" Action and not the "int" - otherwise you won't be able to drag your "Score" GameObject in!
 
      TODO: IMAGE
 
