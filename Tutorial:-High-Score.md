@@ -46,7 +46,7 @@ Select your Congrats object. Click "Add Component" and select "Dino Toolkit > Ac
 
 TODO: Image
 
-# Activator - Comparison
+# Comparison
 
 It looks like all we need now is an [[Activator]] to finish our goal behaviour:
 
@@ -74,4 +74,70 @@ In our case, we'll be comparing two IntData components, so we need an IntCompari
 
      TODO: IMAGE
 
-1.  Test
+1. Find the **On Greater Than ()** section of the Activation List.
+
+     _We are choosing this section because we want to perform an action when the thing we are comparing (the score) is greater than our standard (the high score)_
+
+1. Click the + button to add a new Activation to the **On Greater Than ()** list.
+
+1. Drag in the "High Score" GameObject, select **IntData > ActionSetValue** from the list, and drag in the "Score" GameObject to the new slot.
+
+     _This will perform our first action, replacing the high score's value with the current score's value
+
+     TODO: IMAGE
+
+1. Click the + button to add a second Activation to the **On Greater Than ()** list.
+
+1. Drag in the "High Score" GameObject, and select **IntData > ActionSaveValue** from the list.
+
+     _This will save the newly set high score to disk, so if the game is closed, the value will persist next time it is run._
+
+     TODO: IMAGE
+
+1. Click the + button to add a third Activation to the **On Greater Than ()** list.
+
+1. Drag in the "Congrats" GameObject, and select **EnableObjectAction > ActionEnableObject** from the list.
+
+     _This will perform our second action, turning on the congrats message._
+
+     TODO: IMAGE
+
+That's a lot of setup! However, we aren't quite done. At its heart, a Comparison component is still an Action - that means it won't occur on it's own! We need to trigger the comparison somehow.
+
+# Activating the Comparison
+
+Based on our behaviour statement, it's not clear exactly when this comparison should occur. Let's modify our statement to make that clear:
+
+> When the win screen is displayed, if our player's score is higher than the saved High Score, replace the High Score with the player's current score and display a congratulatory message.
+
+The first part of this is now our final Activator:
+
+> When the win screen is displayed...
+
+Our "High Score" GameObject already has a [[InitializerActivator]] on it - let's add our new activation to the **On Start ()** section of this Activator. This is because we want to make sure it comes AFTER the score and high score have both been loaded, which are set to load in the **On Awake ()** section.
+
+1. Select your "High Score" GameObject.
+
+1. Find the **InitializerActivator** component.
+
+1. Click the + button to add a new Activation to the **On Start ()** list.
+
+1. Drag in the "High Score" GameObject, select **IntComparison > ActionCompareToTarget (Data) ** from the list, and drag in your normal "Score" GameObject.
+
+     _This means we will compare our current score to our high score when the game starts, and trigger any activations in the **IntComparison** component based on this comparison._
+
+     *WARNING:* Make sure to chose the "IntData" Action and not the "int" - otherwise you won't be able to drag your "Score" GameObject in!
+
+     TODO: IMAGE
+
+With that, your high score system should work! 
+
+TODO: IMAGE
+
+If you ever want to reset your high score for testing purposes, you can do that in the editor by right-clicking the **IntData** component and choosing "Clear Saved Value" from the menu.
+
+TODO: IMAGE
+
+# Further Development
+
+You could expand on this high score system even further by adding multiple high scores, or even allowing name entry and saving the player's name. Unfortunately, the Dino Toolkit doesn't support name entry just yet, but it may be added in the future.
